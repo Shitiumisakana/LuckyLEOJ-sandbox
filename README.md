@@ -1,4 +1,4 @@
-# LuckyOJ 安全代码沙箱 (LuckyLEOJ-sandbox)
+# LuckyLEOJ 安全代码沙箱 (LuckyLEOJ-sandbox)
 
 本项目是 LuckyOJ 判题系统的核心组件，负责在隔离环境下编译并运行用户提交的代码。
 * **前端工程**: [LuckyLEOJ-front](https://www.google.com/search?q=https://github.com/Shitiumisakana/LuckyLEOJ-front)
