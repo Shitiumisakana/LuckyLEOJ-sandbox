@@ -17,12 +17,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
-/**
- * @author lonelykkk
- * @email 2765314967@qq.com
- * @date 2024/9/11 18:40
- * @Version V1.0
- */
+
 @Slf4j
 public class JavaCodeSandboxTemplate implements CodeSandbox {
 

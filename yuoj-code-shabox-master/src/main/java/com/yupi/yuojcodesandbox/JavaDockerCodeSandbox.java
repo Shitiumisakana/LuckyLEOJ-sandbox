@@ -26,12 +26,7 @@ import java.util.List;
 import java.util.UUID;
 import java.util.concurrent.TimeUnit;
 
-/**
- * @author lonelykkk
- * @email 2765314967@qq.com
- * @date 2024/9/8 10:42
- * @Version V1.0
- */
+
 public class JavaDockerCodeSandbox extends JavaCodeSandboxTemplate {
 
     private static final long TIME_OUT = 10000L;

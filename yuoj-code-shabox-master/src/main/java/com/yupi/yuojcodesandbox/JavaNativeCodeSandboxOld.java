@@ -17,12 +17,7 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.UUID;
 
-/**
- * @author lonelykkk
- * @email 2765314967@qq.com
- * @date 2024/9/8 10:42
- * @Version V1.0
- */
+
 public class JavaNativeCodeSandboxOld implements CodeSandbox {
 
     private static final String GLOBAL_CODE_DIR_NAME = "tmpCode";

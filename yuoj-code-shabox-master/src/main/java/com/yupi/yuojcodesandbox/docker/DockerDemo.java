@@ -11,12 +11,7 @@ import lombok.val;
 
 import java.util.List;
 
-/**
- * @author lonelykkk
- * @email 2765314967@qq.com
- * @date 2024/9/10 17:10
- * @Version V1.0
- */
+
 public class DockerDemo {
     public static void main(String[] args) throws InterruptedException {
         final DockerClient dockerClient = DockerClientBuilder.getInstance().build();

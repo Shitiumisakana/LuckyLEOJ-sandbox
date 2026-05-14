@@ -6,12 +6,7 @@ import com.yupi.yuojcodesandbox.model.ExecuteCodeResponse;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
-/**
- * @author lonelykkk
- * @email 2765314967@qq.com
- * @date 2024/9/8 10:01
- * @Version V1.0
- */
+
 @RequestMapping
 @RestController
 public class MainController {

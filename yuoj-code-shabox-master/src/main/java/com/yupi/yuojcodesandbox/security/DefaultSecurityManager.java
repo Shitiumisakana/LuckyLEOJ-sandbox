@@ -2,12 +2,7 @@ package com.yupi.yuojcodesandbox.security;
 
 import java.security.Permission;
 
-/**
- * @author lonelykkk
- * @email 2765314967@qq.com
- * @date 2024/9/9 10:39
- * @Version V1.0
- */
+
 public class DefaultSecurityManager extends SecurityManager {
 
     /**

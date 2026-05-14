@@ -4,12 +4,7 @@ import java.io.FileDescriptor;
 import java.net.InetAddress;
 import java.security.Permission;
 
-/**
- * @author lonelykkk
- * @email 2765314967@qq.com
- * @date 2024/9/9 10:39
- * @Version V1.0
- */
+
 public class MySecurityManager extends SecurityManager {
     @Override
     public boolean getInCheck() {
