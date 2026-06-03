@@ -29,7 +29,6 @@ public class ProcessUtils {
             executeMessage.setExitValue(exitValue);
             // 正常退出
             if (exitValue == 0) {
-                System.out.println(opName + "成功");
                 // 分批获取进程的正常输出
                 BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(runProcess.getInputStream()));
                 StringBuilder compileOutputStringBuilder = new StringBuilder();
@@ -41,7 +40,6 @@ public class ProcessUtils {
                 executeMessage.setMessage(compileOutputStringBuilder.toString());
             } else {
                 // 异常退出
-                System.out.println(opName + "失败，错误码： " + exitValue);
                 // 分批获取进程的正常输出
                 BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(runProcess.getInputStream()));
                 StringBuilder compileOutputStringBuilder = new StringBuilder();
@@ -73,13 +71,6 @@ public class ProcessUtils {
     }
 
 
-    /**
-     * 执行交互式进程并获取信息
-     *
-     * @param runProcess
-     * @param opName
-     * @return
-     */
     /**
      * 执行交互式进程并获取信息
      *

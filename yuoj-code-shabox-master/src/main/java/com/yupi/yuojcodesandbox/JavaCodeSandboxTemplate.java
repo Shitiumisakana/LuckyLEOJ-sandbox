@@ -56,7 +56,6 @@ public class JavaCodeSandboxTemplate implements CodeSandbox {
         try {
             Process compileProcess = Runtime.getRuntime().exec(compileCmd);
             ExecuteMessage executeMessage = ProcessUtils.runProcessAndGetMessage(compileProcess, "编译");
-            System.out.println(executeMessage);
             if (executeMessage.getExitValue() != 0) {
                 throw new RuntimeException("编译错误");
             }
@@ -108,7 +107,6 @@ public class JavaCodeSandboxTemplate implements CodeSandbox {
 
                 // 获取执行结果
                 ExecuteMessage executeMessage = ProcessUtils.runProcessAndGetMessage(runProcess, "运行");
-                System.out.println(executeMessage);
                 executeMessageList.add(executeMessage);
 
             } catch (Exception e) {
@@ -182,7 +180,7 @@ public class JavaCodeSandboxTemplate implements CodeSandbox {
         if (userCodeFile.getParentFile() != null) {
             String userCodeParentPath = userCodeFile.getParentFile().getAbsolutePath();
             final boolean del = FileUtil.del(userCodeParentPath);
-            System.out.println("删除" + (del ? "成功" : "失败"));
+            log.debug("临时代码目录删除{}", del ? "成功" : "失败");
             return del;
         }
         return true;
@@ -205,8 +203,7 @@ public class JavaCodeSandboxTemplate implements CodeSandbox {
 
             // 3. 编译代码，得到 class 文件
             // 如果 compileFile 内部抛出 RuntimeException，会直接跳到下面的 catch
-            ExecuteMessage compileFileExecuteMessage = compileFile(userCodeFile);
-            System.out.println("编译结果：" + compileFileExecuteMessage);
+            compileFile(userCodeFile);
 
             // 4. 执行代码，得到输出结果
             List<ExecuteMessage> executeMessageList = runFile(userCodeFile, inputList);
